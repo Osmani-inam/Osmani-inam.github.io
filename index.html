@@ -101,6 +101,7 @@ animation:ltrUp .85s cubic-bezier(.2,.85,.25,1) forwards}
 .shot-block img{width:100%;border-radius:14px;border:1px solid #2c2c2c}
 .shot-block h4{margin:14px 0 6px;font-size:18px;color:#ff7a2f}
 .shot-block p{color:#ccc;line-height:1.6}
+.view-btn{display:block;width:100%;margin-top:16px;background:#ff5a1f;color:#fff;border:0;border-radius:999px;padding:12px;font-weight:700;cursor:pointer;font-size:15px}
 </style></head><body>
 <nav><a class="logo" href="#">INAMUL<b>.</b></a>
 <div class="links"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
@@ -138,7 +139,7 @@ animation:ltrUp .85s cubic-bezier(.2,.85,.25,1) forwards}
 <div class="cards">
 <article class="card reveal" onclick="openProject(0)"><img class="shot" src="carpool.jpg" alt="Carpooling Web Application screenshot"><h3>Carpooling Web Application</h3><div class="stack">Spring Boot · Spring Security · MySQL</div>
 <p>Find and offer rides with email-OTP login, JWT security, bookings, ratings and an admin panel. Built to solve daily travel sharing with trust and safety first.</p><ul class="feats"><li>Email-OTP login</li><li>JWT security</li><li>Ride booking + ratings</li><li>Admin panel</li></ul>
-<div class="card-links" onclick="event.stopPropagation()"><a href="https://carpool-app-hvbs.onrender.com" target="_blank" rel="noopener">Live Demo</a><a href="https://github.com/Osmani-inam/carpool-app" target="_blank" rel="noopener">GitHub</a></div></article>
+<button class="view-btn" onclick="event.stopPropagation();openProject(0)">View screenshots →</button><button class="view-btn" onclick="event.stopPropagation();openProject(1)">View screenshots →</button><button class="view-btn" onclick="event.stopPropagation();openProject(2)">View screenshots →</button><div class="card-links" onclick="event.stopPropagation()"><a href="https://carpool-app-hvbs.onrender.com" target="_blank" rel="noopener">Live Demo</a><a href="https://github.com/Osmani-inam/carpool-app" target="_blank" rel="noopener">GitHub</a></div></article>
 <article class="card reveal" onclick="openProject(1)"><img class="shot" src="finance.jpg" alt="Personal Finance Tracker screenshot"><h3>Personal Finance Tracker</h3><div class="stack">Spring Boot · Java 17 · MySQL</div>
 <p>Track income and expenses with a dashboard, search and filters, category and 6-month charts, savings rate and dark mode.</p><ul class="feats"><li>Income / expense dashboard</li><li>Category charts</li><li>6-month trend</li><li>Search + filters</li></ul>
 <div class="card-links" onclick="event.stopPropagation()"><a href="https://personal-finance-tracker-xi66.onrender.com" target="_blank" rel="noopener">Live Demo</a><a href="https://github.com/Osmani-inam/personal-finance-tracker" target="_blank" rel="noopener">GitHub</a></div></article>
